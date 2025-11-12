@@ -12,7 +12,7 @@ let message_el = document.getElementById("message");
 let sum_el = document.querySelector("#sum");
 let card_el = document.querySelector("#cards");
 let player_el = document.getElementById('player-el');
-let game_start = false;
+let game_started = false;
 
 player_el.textContent = `${player.name}: $ ${player.chips}`;
 
@@ -29,7 +29,7 @@ function getRandomCard() {
 }
 
 function startGame() {
-    if (!game_start) {
+    if (!game_started) {
         isAlive = true;
         let first_card = getRandomCard();
         let second_card = getRandomCard();
@@ -39,7 +39,7 @@ function startGame() {
         card_el.textContent = "Cards: ";
         renderGame();
     }
-    game_start = true;
+    game_started = true;
 }
 
 function renderGame() {
